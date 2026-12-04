@@ -1,0 +1,33 @@
+# Environment files (keep template tracked)
+.env
+.env.*
+!.env.example
+
+# Docker Compose local overrides
+compose.override.yml
+compose.override.yaml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Runtime data & logs
+data/
+volumes/
+logs/
+*.log
+*.tmp
+*.bak
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
